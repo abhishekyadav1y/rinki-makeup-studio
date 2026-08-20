@@ -32,16 +32,16 @@ const looks = [
 ];
 
 const packages = [
-  ["Bridal Makeup", "₹8,999+", "Bridal makeup • lashes • basic hair styling"],
-  ["Engagement / Reception", "₹5,999+", "Glam makeup • lashes • hairstyle"],
-  ["Party Makeup", "₹2,499+", "Soft glam / party makeup • lashes"],
-  ["Hair Styling", "₹1,499+", "Curls • bun • braid • event styling"],
+  ["Normal Engagement Makeup", "₹5,000+", "Bridal makeup • lashes • basic hair styling"],
+  ["HD Engagement makeup", "₹7,000+", "Glam makeup • lashes • hairstyle"],
+  ["Ultra Hd Engagement Makeup", "₹8,000+", "Soft glam / party makeup • lashes"],
+  ["Ultra Pro HD Engagement Makeup((due ,shiny , celebraty look like))", "₹1,0000+", "Curls • bun • braid • event styling"],
 ];
 
 const testimonials = [
-  ["“Absolutely loved my bridal look. Rinki understood exactly what I wanted and made me feel so comfortable.”", "Happy Bride"],
-  ["“The makeup stayed beautiful throughout my event. Very professional and punctual home service.”", "Happy Client"],
-  ["“Natural, elegant and exactly my style. I got so many compliments!”", "Happy Client"],
+  ["“Maine apni bridal makeup ke liye Rinki ko choose kiya tha aur mera experience bahut achha raha. Unhone meri choice ko perfectly samjha aur look bilkul natural aur beautiful diya. Highly recommended!”", "Shwati Mishra"],
+  ["“Party makeup ke liye maine Rinki se booking ki thi. Makeup, hairstyle aur overall look sab kuch bahut achha tha. Sabne mere look ki bahut tareef ki. Thank you so much!”", "Aradhya"],
+  ["“Rinki bahut professional aur friendly hain. Unhone poore time mujhe comfortable feel karwaya aur exactly waisa look diya jaisa maine socha tha. Definitely dobara booking karungi!”", "Kalpna"],
 ];
 
 export default function Home() {
@@ -102,7 +102,7 @@ export default function Home() {
           <div className="portrait-card">
             <div className="portrait-placeholder">
               <span>RK</span>
-              <small>YOUR PHOTO</small>
+              <small></small>
             </div>
             <div className="floating-card">
               <span className="mini-star">✦</span>
@@ -180,7 +180,7 @@ export default function Home() {
         <div className="section-head centered">
           <p className="eyebrow">MY WORK</p>
           <h2>Looks made to be <em>remembered.</em></h2>
-          <p className="section-intro">Replace these showcase cards with your real makeup photos.</p>
+          <p className="section-intro">Explore Our Makeup Transformations.</p>
         </div>
 
         <div className="look-grid">

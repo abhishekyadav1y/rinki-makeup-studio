@@ -23,12 +23,12 @@ const services = [
 ];
 
 const looks = [
-  { label: "Bridal Glam", className: "look-one" },
-  { label: "Soft Glam", className: "look-two" },
-  { label: "Reception Look", className: "look-three" },
-  { label: "Classic Bride", className: "look-four" },
-  { label: "Before", className: "look-five" },
-  { label: "After", className: "look-six" },
+  { label: "Bridal Glam", image: "/1.jpg" },
+  { label: "Soft Glam", image: "/2.jpg" },
+  { label: "Reception Look", image: "/3.png" },
+  { label: "Classic Bride", image: "/4.jpg" },
+  { label: "HD Makeup", image: "/5.jpg" },
+  { label: "Wedding Reception Look", image: "/6.jpg" },
 ];
 
 const packages = [
@@ -182,17 +182,22 @@ export default function Home() {
           <h2>Looks made to be <em>remembered.</em></h2>
           <p className="section-intro">Explore Our Makeup Transformations.</p>
         </div>
+<div className="look-grid">
+  {looks.map((look) => (
+    <div className="look-card" key={look.label}>
+      <img
+        src={look.image}
+        alt={look.label}
+        className="look-image"
+      />
 
-        <div className="look-grid">
-          {looks.map((look) => (
-            <div className={`look-card ${look.className}`} key={look.label}>
-              <div className="look-overlay">
-                <span>{look.label}</span>
-                <small>Rinki Kesharwani</small>
-              </div>
-            </div>
-          ))}
-        </div>
+      <div className="look-overlay">
+        <span>{look.label}</span>
+        <small>Rinki Kesharwani</small>
+      </div>
+    </div>
+  ))}
+</div>
       </section>
 
 
